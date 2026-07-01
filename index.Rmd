@@ -8,41 +8,28 @@ output:
     toc: false
     df_print: paged
 params:
-  nome: "MARIA LÚCIA MAGALHÃES DE OLIVEIRA"
-  data_atualizacao: "2026-06-24"
+  nome: "EDUARDO CHAVES FARIA"
+  data_atualizacao: "2026-07-01"
   frase_identificacao: "Pessoa com informacoes medicas relevantes para atendimento em urgencia."
-  dav_existe: true
+  dav_existe: FALSE
   dav_link: "https://www.dropbox.com/scl/fi/ohpon3pmy582ybzfqyoic/diretiva_short.pdf?rlkey=9om30mcczjxafymd2chvqxz6h&dl=0"
-  dav_resumo: "Existe Diretiva Antecipada de Vontade (DAV). Consulte o documento antes de decisoes clinicas nao emergenciais, sempre que possivel."
-  contato_emergencia_1_nome: "Renata Lúcia Magalhães de Oliveira"
+  dav_resumo: ""
+  contato_emergencia_1_nome: "Júnia Neuenschwander Chaves Faria"
   contato_emergencia_1_relacao: "Filha"
-  contato_emergencia_1_telefone: "+55 31 99796-2226"
-  contato_emergencia_2_nome: "Priscylla Magalhães Faustini"
-  contato_emergencia_2_relacao: "Sobrinha"
-  contato_emergencia_2_telefone: "+55 31 99983-2555"
-  tipo_sanguineo: "O+"
-  alergias: "Iodo de contraste"
+  contato_emergencia_1_telefone: "+55 31 99761-4558"
+  contato_emergencia_2_nome: "Maristela Berg "
+  contato_emergencia_2_relacao: "Esposa"
+  contato_emergencia_2_telefone: "+55 31 9203-4181"
+  tipo_sanguineo: ""
+  alergias: ""
   medicamentos_continuos:  "<br> 
-  1. Rilusol, Comprimido, 50 mg<br>
-  2. Centrium, Comprimido<br>
-  3. Cloridrato de bupropiona, Comprimido, 300 mg<br>
-  4. Benicar 40, Comprimido, 40 mg<br>
-  5. Succinamato desvenlafaxina, Comprimido, 100 mg<br>
-  6. Indapamida, Comprimido, 1,5 mg<br>
-  7. Donaren retard, Comprimido, 100 mg. <br>
-  8. Biotina, Comprimido, 5 mg<br>
-  9. Cálcio com vitamina D, Cápsula, 600 mg<br>
-  10. Leflunomida, Comprimido, 20 mg<br>
-  11. Procoralan 5 mg, Comprimido, 1 mg<br>
-  12. EMISTIN, Comprimido<br>"
+  "
   condicoes_relevantes: "<br> 
-  Atrofia Muscular progressiva<br>
-  Hipertensão arterial<br>
-  Artrite Reumatóide"
-  plano_saude: "Assefaz - Esmeralda"
-  numero_carteirinha: "00010300063184005"
+  "
+  plano_saude: "Unimed"
+  numero_carteirinha: "0 0064770008137000"
   medicos_referencia: "Nao informado"
-  documentos_exames_link: "https://www.dropbox.com/scl/fo/27vlt9bonydqlt8b80s70/AOXIlszMPHgl1jxrgQicdhI?rlkey=tnatttivhjrh3usgtdbcyv39g&dl=0"
+  documentos_exames_link: ""
   observacoes: "Nao informado"
 header-includes:
   - '<meta name="robots" content="noindex, nofollow, noarchive">'
